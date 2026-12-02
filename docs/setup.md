@@ -1,6 +1,14 @@
-# Setup Instructions
+# Setup Guide
+
+## Prerequisites
+
+- Python 3.8 or higher
+- Git 2.x or higher
+
+## How to Run
 
 ```bash
-cd cse103-lab-LAB3
-python3 src/main.py
+git clone <repo-url>
+cd my_first_repo
+python src/main.py
 ```
